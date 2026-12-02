@@ -28,8 +28,8 @@ LinguaWithSerghei is an interactive language-learning platform designed to make 
 
 ## 🛠️ Tech Stack - Backend
 
-- NodeJs + ExpressJs
-- TypeScript
+- Symfony
+- Doctrine ORM
 
 ## 🛠️ Tech Stack - Frontend
 
